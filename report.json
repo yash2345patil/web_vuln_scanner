@@ -1,0 +1,12 @@
+{
+  "scanner": "Web Application Vulnerability Scanner",
+  "target_url": "http://localhost:5000",
+  "generated_at": "2026-12-05T13:20:09.081472+00:00",
+  "summary": {
+    "pages_crawled": 0,
+    "forms_discovered": 0,
+    "query_endpoints_discovered": 0,
+    "vulnerabilities_found": 0
+  },
+  "findings": []
+}
